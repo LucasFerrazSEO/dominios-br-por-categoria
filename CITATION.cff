@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "dominios-br-por-categoria: categorias de domínio .br por profissão e negócio, com quem pode registrar e o documento exigido"
+abstract: "The 146 .br domain categories open to registration at Registro.br (com.br, adv.br, med.br, eng.br, arq.br, odo.br, org.br, ind.br, blog.br, city categories and more): who can register each one (CPF, CNPJ or both), document or proof required, restrictions, official link and check date, with practical notes for local SEO and brand identity. Not an official list. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/dominios-br-por-categoria"
+url: "https://lucasferraz.com"
+keywords:
+  - dominio-br
+  - registro-br
+  - domain-names
+  - cctld
+  - com-br
+  - adv-br
+  - profissoes
+  - local-seo
+  - seo-local
+  - brand-identity
+  - seo
+  - generative-engine-optimization
+  - geo
+  - brazil
+  - dataset
+  - awesome-list

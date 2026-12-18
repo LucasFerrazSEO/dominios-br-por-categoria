@@ -1,0 +1,3538 @@
+{
+  "checked": "2026-12-18",
+  "source": "https://registro.br/dominio/categorias/",
+  "groups": [
+    {
+      "id": "genericos",
+      "registro_br_name": "Genéricos",
+      "name": {
+        "pt": "Genéricos",
+        "en": "Generic",
+        "es": "Genéricos"
+      },
+      "who": {
+        "pt": "CPF ou CNPJ na maioria; wiki.br só CPF e etc.br só CNPJ",
+        "en": "CPF or CNPJ for most; wiki.br CPF only and etc.br CNPJ only",
+        "es": "CPF o CNPJ en la mayoría; wiki.br solo CPF y etc.br solo CNPJ"
+      }
+    },
+    {
+      "id": "profissoes",
+      "registro_br_name": "Profissões",
+      "name": {
+        "pt": "Profissionais liberais",
+        "en": "Professionals",
+        "es": "Profesionales liberales"
+      },
+      "who": {
+        "pt": "Só pessoa física (CPF)",
+        "en": "Individuals only (CPF)",
+        "es": "Solo persona física (CPF)"
+      }
+    },
+    {
+      "id": "pessoais",
+      "registro_br_name": "Pessoais",
+      "name": {
+        "pt": "Pessoais",
+        "en": "Personal",
+        "es": "Personales"
+      },
+      "who": {
+        "pt": "Só pessoa física (CPF)",
+        "en": "Individuals only (CPF)",
+        "es": "Solo persona física (CPF)"
+      }
+    },
+    {
+      "id": "negocios",
+      "registro_br_name": "Negócios",
+      "name": {
+        "pt": "Negócios",
+        "en": "Business",
+        "es": "Negocios"
+      },
+      "who": {
+        "pt": "CNPJ na maioria; eco.br, log.br e emp.br aceitam CPF ou CNPJ; leilao.br só CPF",
+        "en": "CNPJ for most; eco.br, log.br and emp.br accept CPF or CNPJ; leilao.br CPF only",
+        "es": "CNPJ en la mayoría; eco.br, log.br y emp.br aceptan CPF o CNPJ; leilao.br solo CPF"
+      }
+    },
+    {
+      "id": "tecnologia",
+      "registro_br_name": "Tecnologia",
+      "name": {
+        "pt": "Tecnologia",
+        "en": "Technology",
+        "es": "Tecnología"
+      },
+      "who": {
+        "pt": "CPF ou CNPJ",
+        "en": "CPF or CNPJ",
+        "es": "CPF o CNPJ"
+      }
+    },
+    {
+      "id": "terceiro-setor",
+      "registro_br_name": "Terceiro Setor",
+      "name": {
+        "pt": "Terceiro setor",
+        "en": "Non-profit sector",
+        "es": "Tercer sector"
+      },
+      "who": {
+        "pt": "coop.br e org.br só CNPJ; ong.br CPF ou CNPJ",
+        "en": "coop.br and org.br CNPJ only; ong.br CPF or CNPJ",
+        "es": "coop.br y org.br solo CNPJ; ong.br CPF o CNPJ"
+      }
+    },
+    {
+      "id": "cultura",
+      "registro_br_name": "Cultura",
+      "name": {
+        "pt": "Cultura",
+        "en": "Culture",
+        "es": "Cultura"
+      },
+      "who": {
+        "pt": "CNPJ na maioria; art.br aceita CPF ou CNPJ",
+        "en": "CNPJ for most; art.br accepts CPF or CNPJ",
+        "es": "CNPJ en la mayoría; art.br acepta CPF o CNPJ"
+      }
+    },
+    {
+      "id": "entretenimento",
+      "registro_br_name": "Entretenimento",
+      "name": {
+        "pt": "Entretenimento",
+        "en": "Entertainment",
+        "es": "Entretenimiento"
+      },
+      "who": {
+        "pt": "bet.br e esp.br só CNPJ; flog.br, qsl.br e vlog.br só CPF",
+        "en": "bet.br and esp.br CNPJ only; flog.br, qsl.br and vlog.br CPF only",
+        "es": "bet.br y esp.br solo CNPJ; flog.br, qsl.br y vlog.br solo CPF"
+      }
+    },
+    {
+      "id": "educacao",
+      "registro_br_name": "Educação",
+      "name": {
+        "pt": "Educação",
+        "en": "Education",
+        "es": "Educación"
+      },
+      "who": {
+        "pt": "Só CNPJ, com comprovação enviada ao Registro.br",
+        "en": "CNPJ only, with proof sent to Registro.br",
+        "es": "Solo CNPJ, con comprobante enviado a Registro.br"
+      }
+    },
+    {
+      "id": "poder-publico",
+      "registro_br_name": "Poder público",
+      "name": {
+        "pt": "Poder público",
+        "en": "Public sector",
+        "es": "Poder público"
+      },
+      "who": {
+        "pt": "Só CNPJ do órgão, com autorização do órgão competente",
+        "en": "Only the body's CNPJ, with authorization from the competent body",
+        "es": "Solo el CNPJ del órgano, con autorización del órgano competente"
+      }
+    },
+    {
+      "id": "localidades",
+      "registro_br_name": "Localidades",
+      "name": {
+        "pt": "Cidades e regiões",
+        "en": "Cities and regions",
+        "es": "Ciudades y regiones"
+      },
+      "who": {
+        "pt": "CPF ou CNPJ",
+        "en": "CPF or CNPJ",
+        "es": "CPF o CNPJ"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "com-br",
+      "domain": "com.br",
+      "group": "genericos",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Atividades comerciais",
+        "en": "Commercial activities",
+        "es": "Actividades comerciales"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "net-br",
+      "domain": "net.br",
+      "group": "genericos",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Atividades comerciais",
+        "en": "Commercial activities",
+        "es": "Actividades comerciales"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "social-br",
+      "domain": "social.br",
+      "group": "genericos",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Redes sociais (aberta em 01/09/2025)",
+        "en": "Social networks (open since 2025-09-01)",
+        "es": "Redes sociales (abierta desde el 01/09/2025)"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Aberta desde 01/09/2025, para qualquer pessoa física ou jurídica",
+        "en": "Open since 2025-09-01 to any individual or company",
+        "es": "Abierta desde el 01/09/2025 para cualquier persona física o jurídica"
+      },
+      "rule_url": "https://registro.br/noticias/novas-categorias-de-registro-do-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "xyz-br",
+      "domain": "xyz.br",
+      "group": "genericos",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Miscelânea (aberta em 01/09/2025)",
+        "en": "Miscellaneous (open since 2025-09-01)",
+        "es": "Miscelánea (abierta desde el 01/09/2025)"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Aberta desde 01/09/2025, para qualquer pessoa física ou jurídica",
+        "en": "Open since 2025-09-01 to any individual or company",
+        "es": "Abierta desde el 01/09/2025 para cualquier persona física o jurídica"
+      },
+      "rule_url": "https://registro.br/noticias/novas-categorias-de-registro-do-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "wiki-br",
+      "domain": "wiki.br",
+      "group": "genericos",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Páginas do tipo wiki",
+        "en": "Wiki pages",
+        "es": "Páginas tipo wiki"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "etc-br",
+      "domain": "etc.br",
+      "group": "genericos",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Empresas que não se enquadram nas outras categorias",
+        "en": "Companies that fit no other category",
+        "es": "Empresas que no encajan en las demás categorías"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "adm-br",
+      "domain": "adm.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Administradores",
+        "en": "Business administrators",
+        "es": "Administradores"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "adv-br",
+      "domain": "adv.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Advogados",
+        "en": "Lawyers",
+        "es": "Abogados"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "arq-br",
+      "domain": "arq.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Arquitetos",
+        "en": "Architects",
+        "es": "Arquitectos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ato-br",
+      "domain": "ato.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Atores",
+        "en": "Actors",
+        "es": "Actores"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bib-br",
+      "domain": "bib.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Bibliotecários",
+        "en": "Librarians",
+        "es": "Bibliotecarios"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bio-br",
+      "domain": "bio.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Biólogos",
+        "en": "Biologists",
+        "es": "Biólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bmd-br",
+      "domain": "bmd.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Biomédicos",
+        "en": "Biomedical scientists",
+        "es": "Biomédicos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "cim-br",
+      "domain": "cim.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Corretores",
+        "en": "Brokers",
+        "es": "Corredores"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "cng-br",
+      "domain": "cng.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Cenógrafos",
+        "en": "Set designers",
+        "es": "Escenógrafos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "cnt-br",
+      "domain": "cnt.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Contadores",
+        "en": "Accountants",
+        "es": "Contadores"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "coz-br",
+      "domain": "coz.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Profissionais de gastronomia",
+        "en": "Culinary professionals",
+        "es": "Profesionales de gastronomía"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "des-br",
+      "domain": "des.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Designers e desenhistas",
+        "en": "Designers and draftspeople",
+        "es": "Diseñadores y dibujantes"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "det-br",
+      "domain": "det.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Detetives e investigadores particulares",
+        "en": "Private detectives and investigators",
+        "es": "Detectives e investigadores privados"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ecn-br",
+      "domain": "ecn.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Economistas",
+        "en": "Economists",
+        "es": "Economistas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "enf-br",
+      "domain": "enf.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Profissionais de enfermagem",
+        "en": "Nursing professionals",
+        "es": "Profesionales de enfermería"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "eng-br",
+      "domain": "eng.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Engenheiros",
+        "en": "Engineers",
+        "es": "Ingenieros"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "eti-br",
+      "domain": "eti.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Especialistas em tecnologia da informação",
+        "en": "Information technology specialists",
+        "es": "Especialistas en tecnología de la información"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fnd-br",
+      "domain": "fnd.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Fonoaudiólogos",
+        "en": "Speech therapists",
+        "es": "Fonoaudiólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fot-br",
+      "domain": "fot.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Fotógrafos",
+        "en": "Photographers",
+        "es": "Fotógrafos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fst-br",
+      "domain": "fst.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Fisioterapeutas",
+        "en": "Physiotherapists",
+        "es": "Fisioterapeutas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "geo-br",
+      "domain": "geo.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Geólogos",
+        "en": "Geologists",
+        "es": "Geólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ggf-br",
+      "domain": "ggf.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Geógrafos",
+        "en": "Geographers",
+        "es": "Geógrafos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "jor-br",
+      "domain": "jor.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Jornalistas",
+        "en": "Journalists",
+        "es": "Periodistas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "lel-br",
+      "domain": "lel.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Leiloeiros",
+        "en": "Auctioneers",
+        "es": "Martilleros"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "mat-br",
+      "domain": "mat.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Matemáticos e estatísticos",
+        "en": "Mathematicians and statisticians",
+        "es": "Matemáticos y estadísticos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "med-br",
+      "domain": "med.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Médicos",
+        "en": "Physicians",
+        "es": "Médicos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "mus-br",
+      "domain": "mus.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Músicos",
+        "en": "Musicians",
+        "es": "Músicos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "not-br",
+      "domain": "not.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Notários",
+        "en": "Notaries",
+        "es": "Notarios"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ntr-br",
+      "domain": "ntr.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Nutricionistas",
+        "en": "Nutritionists",
+        "es": "Nutricionistas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "odo-br",
+      "domain": "odo.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Dentistas",
+        "en": "Dentists",
+        "es": "Dentistas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ppg-br",
+      "domain": "ppg.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Publicitários e profissionais de propaganda e marketing",
+        "en": "Advertising and marketing professionals",
+        "es": "Publicistas y profesionales de publicidad y marketing"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "pro-br",
+      "domain": "pro.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Professores",
+        "en": "Teachers",
+        "es": "Profesores"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "psc-br",
+      "domain": "psc.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Psicólogos",
+        "en": "Psychologists",
+        "es": "Psicólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "rep-br",
+      "domain": "rep.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Representantes comerciais",
+        "en": "Sales representatives",
+        "es": "Representantes comerciales"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "slg-br",
+      "domain": "slg.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Sociólogos",
+        "en": "Sociologists",
+        "es": "Sociólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "taxi-br",
+      "domain": "taxi.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Taxistas",
+        "en": "Taxi drivers",
+        "es": "Taxistas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "teo-br",
+      "domain": "teo.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Teólogos",
+        "en": "Theologians",
+        "es": "Teólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "trd-br",
+      "domain": "trd.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Tradutores",
+        "en": "Translators",
+        "es": "Traductores"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "vet-br",
+      "domain": "vet.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Veterinários",
+        "en": "Veterinarians",
+        "es": "Veterinarios"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "zlg-br",
+      "domain": "zlg.br",
+      "group": "profissoes",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Zoólogos",
+        "en": "Zoologists",
+        "es": "Zoólogos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado; a página oficial não exige registro no conselho, e o contrato permite ao Registro.br pedir documentos ao titular",
+        "en": "No document listed; the official page does not require council registration, and the contract lets Registro.br ask the holder for documents",
+        "es": "Ningún documento indicado; la página oficial no exige registro en el consejo, y el contrato permite a Registro.br pedir documentos al titular"
+      },
+      "restrictions": {
+        "pt": "Só CPF; não pode ser transferido para CNPJ",
+        "en": "CPF only; cannot be transferred to a CNPJ",
+        "es": "Solo CPF; no puede transferirse a un CNPJ"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "blog-br",
+      "domain": "blog.br",
+      "group": "pessoais",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Blogs",
+        "en": "Blogs",
+        "es": "Blogs"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "nom-br",
+      "domain": "nom.br",
+      "group": "pessoais",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Pessoas físicas",
+        "en": "Individuals",
+        "es": "Personas físicas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "eco-br",
+      "domain": "eco.br",
+      "group": "negocios",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Atividades com foco ambiental",
+        "en": "Environmental activities",
+        "es": "Actividades con enfoque ambiental"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "log-br",
+      "domain": "log.br",
+      "group": "negocios",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Transporte e logística",
+        "en": "Transport and logistics",
+        "es": "Transporte y logística"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "emp-br",
+      "domain": "emp.br",
+      "group": "negocios",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Pequenas e microempresas",
+        "en": "Small and micro businesses",
+        "es": "Pequeñas y microempresas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Registro só por meio de provedores de serviço; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "Registration only through service providers; Registro.br DNS is not offered, a provider is needed",
+        "es": "Registro solo a través de proveedores de servicios; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "leilao-br",
+      "domain": "leilao.br",
+      "group": "negocios",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Leilões",
+        "en": "Auctions",
+        "es": "Subastas"
+      },
+      "document": {
+        "pt": "Autorização da Federação das Juntas Comerciais (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the Federation of Commercial Registries (no document sent to Registro.br)",
+        "es": "Autorización de la Federación de las Juntas Comerciales (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "O painel de estatísticas do Registro.br lista leilao.br entre as profissões; para leiloeiros há também lel.br",
+        "en": "Registro.br's statistics panel lists leilao.br among professions; auctioneers also have lel.br",
+        "es": "El panel de estadísticas de Registro.br incluye leilao.br entre las profesiones; para martilleros también existe lel.br"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "agr-br",
+      "domain": "agr.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Empresas agrícolas e fazendas",
+        "en": "Agricultural companies and farms",
+        "es": "Empresas agrícolas y haciendas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "far-br",
+      "domain": "far.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Farmácias e drogarias",
+        "en": "Pharmacies and drugstores",
+        "es": "Farmacias y droguerías"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "imb-br",
+      "domain": "imb.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Imobiliárias",
+        "en": "Real estate agencies",
+        "es": "Inmobiliarias"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ind-br",
+      "domain": "ind.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Indústrias",
+        "en": "Manufacturing companies",
+        "es": "Industrias"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "inf-br",
+      "domain": "inf.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Meios de informação, como rádios, jornais e bibliotecas",
+        "en": "Information media, such as radio, newspapers and libraries",
+        "es": "Medios de información, como radios, periódicos y bibliotecas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "srv-br",
+      "domain": "srv.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Empresas prestadoras de serviços",
+        "en": "Service companies",
+        "es": "Empresas de servicios"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tmp-br",
+      "domain": "tmp.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Eventos temporários, como feiras e exposições",
+        "en": "Temporary events, such as fairs and exhibitions",
+        "es": "Eventos temporales, como ferias y exposiciones"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tur-br",
+      "domain": "tur.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Empresas de turismo",
+        "en": "Tourism companies",
+        "es": "Empresas de turismo"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "psi-br",
+      "domain": "psi.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Provedores de acesso à internet",
+        "en": "Internet service providers",
+        "es": "Proveedores de acceso a internet"
+      },
+      "document": {
+        "pt": "Comprovação de que a empresa é provedora de acesso à internet, enviada a doc@registro.br",
+        "en": "Proof that the company is an internet access provider, sent to doc@registro.br",
+        "es": "Comprobante de que la empresa es proveedora de acceso a internet, enviado a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "b-br",
+      "domain": "b.br",
+      "group": "negocios",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Bancos",
+        "en": "Banks",
+        "es": "Bancos"
+      },
+      "document": {
+        "pt": "Autorização do Banco Central (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the Central Bank of Brazil (no document sent to Registro.br)",
+        "es": "Autorización del Banco Central (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "api-br",
+      "domain": "api.br",
+      "group": "tecnologia",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Interfaces para aplicações (aberta em 01/09/2025)",
+        "en": "Application interfaces (open since 2025-09-01)",
+        "es": "Interfaces de aplicaciones (abierta desde el 01/09/2025)"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Aberta desde 01/09/2025, para qualquer pessoa física ou jurídica",
+        "en": "Open since 2025-09-01 to any individual or company",
+        "es": "Abierta desde el 01/09/2025 para cualquier persona física o jurídica"
+      },
+      "rule_url": "https://registro.br/noticias/novas-categorias-de-registro-do-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "app-br",
+      "domain": "app.br",
+      "group": "tecnologia",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Aplicativos",
+        "en": "Apps",
+        "es": "Aplicaciones"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "dev-br",
+      "domain": "dev.br",
+      "group": "tecnologia",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Desenvolvedores e plataformas de desenvolvimento",
+        "en": "Developers and development platforms",
+        "es": "Desarrolladores y plataformas de desarrollo"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ia-br",
+      "domain": "ia.br",
+      "group": "tecnologia",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Inteligência artificial (aberta em 01/09/2025)",
+        "en": "Artificial intelligence (open since 2025-09-01)",
+        "es": "Inteligencia artificial (abierta desde el 01/09/2025)"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Aberta desde 01/09/2025, para qualquer pessoa física ou jurídica",
+        "en": "Open since 2025-09-01 to any individual or company",
+        "es": "Abierta desde el 01/09/2025 para cualquier persona física o jurídica"
+      },
+      "rule_url": "https://registro.br/noticias/novas-categorias-de-registro-do-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "seg-br",
+      "domain": "seg.br",
+      "group": "tecnologia",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Segurança",
+        "en": "Security",
+        "es": "Seguridad"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tec-br",
+      "domain": "tec.br",
+      "group": "tecnologia",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Tecnologia",
+        "en": "Technology",
+        "es": "Tecnología"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "coop-br",
+      "domain": "coop.br",
+      "group": "terceiro-setor",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Cooperativas",
+        "en": "Cooperatives",
+        "es": "Cooperativas"
+      },
+      "document": {
+        "pt": "Comprovante de que o titular é cooperativa, enviado a doc@registro.br",
+        "en": "Proof that the holder is a cooperative, sent to doc@registro.br",
+        "es": "Comprobante de que el titular es una cooperativa, enviado a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ong-br",
+      "domain": "ong.br",
+      "group": "terceiro-setor",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Atividades não governamentais, individuais ou associativas",
+        "en": "Non-governmental activities, individual or associative",
+        "es": "Actividades no gubernamentales, individuales o asociativas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Associação informal fica no CPF de um membro; se o nome já existe em org.br, só o titular dele pode registrar",
+        "en": "An informal association is registered under a member's CPF; if the name already exists under org.br, only its holder can register it",
+        "es": "Una asociación informal queda a nombre del CPF de un miembro; si el nombre ya existe en org.br, solo su titular puede registrarlo"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/dominio-ong-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "org-br",
+      "domain": "org.br",
+      "group": "terceiro-setor",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Instituições não governamentais sem fins lucrativos",
+        "en": "Non-governmental non-profit institutions",
+        "es": "Instituciones no gubernamentales sin fines de lucro"
+      },
+      "document": {
+        "pt": "Documento que comprove a natureza de instituição não governamental sem fins lucrativos, enviado a doc@registro.br",
+        "en": "Document proving it is a non-governmental non-profit institution, sent to doc@registro.br",
+        "es": "Documento que compruebe que es una institución no gubernamental sin fines de lucro, enviado a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "art-br",
+      "domain": "art.br",
+      "group": "cultura",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Artes, como música, pintura e folclore",
+        "en": "Arts, such as music, painting and folklore",
+        "es": "Artes, como música, pintura y folclore"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "rec-br",
+      "domain": "rec.br",
+      "group": "cultura",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Entretenimento, diversão e jogos",
+        "en": "Recreation, entertainment and games",
+        "es": "Entretenimiento, diversión y juegos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tv-br",
+      "domain": "tv.br",
+      "group": "cultura",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Radiodifusão ou transmissão de sons e imagens pela internet",
+        "en": "Broadcasting or online transmission of sound and images",
+        "es": "Radiodifusión o transmisión de sonido e imagen por internet"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "am-br",
+      "domain": "am.br",
+      "group": "cultura",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Rádios AM",
+        "en": "AM radio stations",
+        "es": "Radios AM"
+      },
+      "document": {
+        "pt": "Comprovante da ANATEL de radiodifusão AM, enviado a doc@registro.br",
+        "en": "ANATEL proof of AM broadcasting, sent to doc@registro.br",
+        "es": "Comprobante de ANATEL de radiodifusión AM, enviado a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fm-br",
+      "domain": "fm.br",
+      "group": "cultura",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Rádios FM",
+        "en": "FM radio stations",
+        "es": "Radios FM"
+      },
+      "document": {
+        "pt": "Comprovante da ANATEL de radiodifusão FM, enviado a doc@registro.br",
+        "en": "ANATEL proof of FM broadcasting, sent to doc@registro.br",
+        "es": "Comprobante de ANATEL de radiodifusión FM, enviado a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "radio-br",
+      "domain": "radio.br",
+      "group": "cultura",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Empresas que transmitem áudio pela internet",
+        "en": "Companies that stream audio online",
+        "es": "Empresas que transmiten audio por internet"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Se o nome já existe em am.br ou fm.br, só o titular dele pode registrar",
+        "en": "If the name already exists under am.br or fm.br, only its holder can register it",
+        "es": "Si el nombre ya existe en am.br o fm.br, solo su titular puede registrarlo"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/dominio-radio-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bet-br",
+      "domain": "bet.br",
+      "group": "entretenimento",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Apostas de quota fixa",
+        "en": "Fixed-odds betting",
+        "es": "Apuestas de cuota fija"
+      },
+      "document": {
+        "pt": "Aprovação da Secretaria de Prêmios e Apostas do Ministério da Fazenda (sem envio de documento ao Registro.br)",
+        "en": "Approval by the Secretariat of Prizes and Betting of the Ministry of Finance (no document sent to Registro.br)",
+        "es": "Aprobación de la Secretaría de Premios y Apuestas del Ministerio de Hacienda (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "esp-br",
+      "domain": "esp.br",
+      "group": "entretenimento",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Esporte em geral",
+        "en": "Sports in general",
+        "es": "Deporte en general"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "flog-br",
+      "domain": "flog.br",
+      "group": "entretenimento",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Fotologs",
+        "en": "Photo logs",
+        "es": "Fotologs"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "qsl-br",
+      "domain": "qsl.br",
+      "group": "entretenimento",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Radioamadores",
+        "en": "Amateur radio operators",
+        "es": "Radioaficionados"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "vlog-br",
+      "domain": "vlog.br",
+      "group": "entretenimento",
+      "holder": "cpf",
+      "meaning": {
+        "pt": "Videologs",
+        "en": "Video logs",
+        "es": "Videologs"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "edu-br",
+      "domain": "edu.br",
+      "group": "educacao",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Instituições de ensino superior",
+        "en": "Higher education institutions",
+        "es": "Instituciones de educación superior"
+      },
+      "document": {
+        "pt": "Documento do MEC que comprove a atividade e documento que mostre que o nome não é genérico, enviados a doc@registro.br",
+        "en": "Ministry of Education (MEC) document proving the activity and a document showing the name is not generic, sent to doc@registro.br",
+        "es": "Documento del MEC que compruebe la actividad y documento que muestre que el nombre no es genérico, enviados a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Só instituição de ensino superior; o nome não pode ser genérico e precisa ter relação com a razão social ou a sigla da instituição ou da mantenedora; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "Higher education institutions only; the name cannot be generic and must relate to the legal name or acronym of the institution or its sponsor; Registro.br DNS is not offered, a provider is needed",
+        "es": "Solo instituciones de educación superior; el nombre no puede ser genérico y debe relacionarse con la razón social o la sigla de la institución o de su mantenedora; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/dominio-edu-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "g12-br",
+      "domain": "g12.br",
+      "group": "educacao",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Escolas de ensino fundamental e médio",
+        "en": "Primary and secondary schools",
+        "es": "Escuelas de educación primaria y secundaria"
+      },
+      "document": {
+        "pt": "Documento que comprove ser escola de ensino fundamental ou médio, enviado a doc@registro.br",
+        "en": "Document proving it is a primary or secondary school, sent to doc@registro.br",
+        "es": "Documento que compruebe que es escuela de educación primaria o secundaria, enviado a doc@registro.br"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "gov-br",
+      "domain": "gov.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Órgãos do governo federal",
+        "en": "Federal government bodies",
+        "es": "Órganos del gobierno federal"
+      },
+      "document": {
+        "pt": "Comprovação de que o órgão pertence ao governo federal (sem envio de documento ao Registro.br)",
+        "en": "Proof that the body belongs to the federal government (no document sent to Registro.br)",
+        "es": "Comprobante de que el órgano pertenece al gobierno federal (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "Só órgãos federais; estados e municípios pedem subdomínio sob a sigla da UF (uf.gov.br); o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "Federal bodies only; states and municipalities request a subdomain under their state code (uf.gov.br); Registro.br DNS is not offered, a provider is needed",
+        "es": "Solo órganos federales; estados y municipios piden subdominio bajo la sigla del estado (uf.gov.br); el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/registrar-minha-cidade-gov-br/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "mil-br",
+      "domain": "mil.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Forças Armadas",
+        "en": "Brazilian Armed Forces",
+        "es": "Fuerzas Armadas"
+      },
+      "document": {
+        "pt": "Autorização do Ministério da Defesa (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the Ministry of Defense (no document sent to Registro.br)",
+        "es": "Autorización del Ministerio de Defensa (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "Nenhuma além do tipo de titular",
+        "en": "None beyond the holder type",
+        "es": "Ninguna además del tipo de titular"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "def-br",
+      "domain": "def.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Defensorias públicas",
+        "en": "Public defender offices",
+        "es": "Defensorías públicas"
+      },
+      "document": {
+        "pt": "Autorização do Colégio Nacional dos Defensores Públicos Gerais (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the National College of Public Defenders General (no document sent to Registro.br)",
+        "es": "Autorización del Colegio Nacional de Defensores Públicos Generales (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "jus-br",
+      "domain": "jus.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Poder Judiciário",
+        "en": "Judiciary",
+        "es": "Poder Judicial"
+      },
+      "document": {
+        "pt": "Autorização do Conselho Nacional de Justiça (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the National Council of Justice (no document sent to Registro.br)",
+        "es": "Autorización del Consejo Nacional de Justicia (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "leg-br",
+      "domain": "leg.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Poder Legislativo",
+        "en": "Legislature",
+        "es": "Poder Legislativo"
+      },
+      "document": {
+        "pt": "Comprovação de que a instituição é ligada ao Poder Legislativo (sem envio de documento ao Registro.br)",
+        "en": "Proof that the institution belongs to the Legislature (no document sent to Registro.br)",
+        "es": "Comprobante de que la institución pertenece al Poder Legislativo (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "mp-br",
+      "domain": "mp.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Ministério Público",
+        "en": "Public Prosecutor's Office",
+        "es": "Ministerio Público"
+      },
+      "document": {
+        "pt": "Autorização do Conselho Nacional do Ministério Público (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the National Council of the Public Prosecutor's Office (no document sent to Registro.br)",
+        "es": "Autorización del Consejo Nacional del Ministerio Público (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tc-br",
+      "domain": "tc.br",
+      "group": "poder-publico",
+      "holder": "cnpj",
+      "meaning": {
+        "pt": "Tribunais de contas",
+        "en": "Audit courts",
+        "es": "Tribunales de cuentas"
+      },
+      "document": {
+        "pt": "Autorização do Conselho Gestor do TC.BR (sem envio de documento ao Registro.br)",
+        "en": "Authorization from the TC.BR Management Council (no document sent to Registro.br)",
+        "es": "Autorización del Consejo Gestor de TC.BR (sin envío de documento a Registro.br)"
+      },
+      "restrictions": {
+        "pt": "DNSSEC obrigatório; o DNS do Registro.br não é oferecido, é preciso um provedor",
+        "en": "DNSSEC required; Registro.br DNS is not offered, a provider is needed",
+        "es": "DNSSEC obligatorio; el DNS de Registro.br no se ofrece, hace falta un proveedor"
+      },
+      "rule_url": "https://registro.br/ajuda/registro-de-novos-dominios/categorias-envio-documentacao/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "9guacu-br",
+      "domain": "9guacu.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Nova Iguaçu",
+        "en": "City of Nova Iguaçu",
+        "es": "Nova Iguaçu"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "abc-br",
+      "domain": "abc.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Região do ABC Paulista",
+        "en": "ABC Paulista region",
+        "es": "Región del ABC Paulista"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "aju-br",
+      "domain": "aju.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Aracaju",
+        "en": "City of Aracaju",
+        "es": "Aracaju"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anani-br",
+      "domain": "anani.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Ananindeua",
+        "en": "City of Ananindeua",
+        "es": "Ananindeua"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "aparecida-br",
+      "domain": "aparecida.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Aparecida",
+        "en": "City of Aparecida",
+        "es": "Aparecida"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "barueri-br",
+      "domain": "barueri.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Barueri",
+        "en": "City of Barueri",
+        "es": "Barueri"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "belem-br",
+      "domain": "belem.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Belém",
+        "en": "City of Belém",
+        "es": "Belém"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bhz-br",
+      "domain": "bhz.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Belo Horizonte",
+        "en": "City of Belo Horizonte",
+        "es": "Belo Horizonte"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "boavista-br",
+      "domain": "boavista.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Boa Vista",
+        "en": "City of Boa Vista",
+        "es": "Boa Vista"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "bsb-br",
+      "domain": "bsb.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Brasília",
+        "en": "City of Brasília",
+        "es": "Brasília"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "campinagrande-br",
+      "domain": "campinagrande.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Campina Grande",
+        "en": "City of Campina Grande",
+        "es": "Campina Grande"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "campinas-br",
+      "domain": "campinas.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Campinas",
+        "en": "City of Campinas",
+        "es": "Campinas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "caxias-br",
+      "domain": "caxias.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Caxias",
+        "en": "City of Caxias",
+        "es": "Caxias"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "contagem-br",
+      "domain": "contagem.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Contagem",
+        "en": "City of Contagem",
+        "es": "Contagem"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "cuiaba-br",
+      "domain": "cuiaba.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Cuiabá",
+        "en": "City of Cuiabá",
+        "es": "Cuiabá"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "curitiba-br",
+      "domain": "curitiba.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Curitiba",
+        "en": "City of Curitiba",
+        "es": "Curitiba"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "feira-br",
+      "domain": "feira.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Feira de Santana",
+        "en": "City of Feira de Santana",
+        "es": "Feira de Santana"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "floripa-br",
+      "domain": "floripa.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Florianópolis",
+        "en": "City of Florianópolis",
+        "es": "Florianópolis"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fortal-br",
+      "domain": "fortal.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Fortaleza",
+        "en": "City of Fortaleza",
+        "es": "Fortaleza"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "foz-br",
+      "domain": "foz.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Foz do Iguaçu",
+        "en": "City of Foz do Iguaçu",
+        "es": "Foz do Iguaçu"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "goiania-br",
+      "domain": "goiania.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Goiânia",
+        "en": "City of Goiânia",
+        "es": "Goiânia"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "gru-br",
+      "domain": "gru.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Guarulhos",
+        "en": "City of Guarulhos",
+        "es": "Guarulhos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "jab-br",
+      "domain": "jab.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Jaboatão dos Guararapes",
+        "en": "City of Jaboatão dos Guararapes",
+        "es": "Jaboatão dos Guararapes"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "jampa-br",
+      "domain": "jampa.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "João Pessoa",
+        "en": "City of João Pessoa",
+        "es": "João Pessoa"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "jdf-br",
+      "domain": "jdf.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Juiz de Fora",
+        "en": "City of Juiz de Fora",
+        "es": "Juiz de Fora"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "joinville-br",
+      "domain": "joinville.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Joinville",
+        "en": "City of Joinville",
+        "es": "Joinville"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "londrina-br",
+      "domain": "londrina.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Londrina",
+        "en": "City of Londrina",
+        "es": "Londrina"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "macapa-br",
+      "domain": "macapa.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Macapá",
+        "en": "City of Macapá",
+        "es": "Macapá"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "maceio-br",
+      "domain": "maceio.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Maceió",
+        "en": "City of Maceió",
+        "es": "Maceió"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "manaus-br",
+      "domain": "manaus.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Manaus",
+        "en": "City of Manaus",
+        "es": "Manaus"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "maringa-br",
+      "domain": "maringa.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Maringá",
+        "en": "City of Maringá",
+        "es": "Maringá"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "morena-br",
+      "domain": "morena.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Campo Grande",
+        "en": "City of Campo Grande",
+        "es": "Campo Grande"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "natal-br",
+      "domain": "natal.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Natal",
+        "en": "City of Natal",
+        "es": "Natal"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "niteroi-br",
+      "domain": "niteroi.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Niterói",
+        "en": "City of Niterói",
+        "es": "Niterói"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "osasco-br",
+      "domain": "osasco.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Osasco",
+        "en": "City of Osasco",
+        "es": "Osasco"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "palmas-br",
+      "domain": "palmas.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Palmas",
+        "en": "City of Palmas",
+        "es": "Palmas"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "poa-br",
+      "domain": "poa.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Porto Alegre",
+        "en": "City of Porto Alegre",
+        "es": "Porto Alegre"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "pvh-br",
+      "domain": "pvh.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Porto Velho",
+        "en": "City of Porto Velho",
+        "es": "Porto Velho"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "recife-br",
+      "domain": "recife.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Recife",
+        "en": "City of Recife",
+        "es": "Recife"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ribeirao-br",
+      "domain": "ribeirao.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Ribeirão",
+        "en": "City of Ribeirão",
+        "es": "Ribeirão"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "rio-br",
+      "domain": "rio.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Rio de Janeiro",
+        "en": "City of Rio de Janeiro",
+        "es": "Rio de Janeiro"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "riobranco-br",
+      "domain": "riobranco.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Rio Branco",
+        "en": "City of Rio Branco",
+        "es": "Rio Branco"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "riopreto-br",
+      "domain": "riopreto.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "São José do Rio Preto",
+        "en": "City of São José do Rio Preto",
+        "es": "São José do Rio Preto"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "salvador-br",
+      "domain": "salvador.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Salvador",
+        "en": "City of Salvador",
+        "es": "Salvador"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sampa-br",
+      "domain": "sampa.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "São Paulo",
+        "en": "City of São Paulo",
+        "es": "São Paulo"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "santamaria-br",
+      "domain": "santamaria.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Santa Maria",
+        "en": "City of Santa Maria",
+        "es": "Santa Maria"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "santoandre-br",
+      "domain": "santoandre.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Santo André",
+        "en": "City of Santo André",
+        "es": "Santo André"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "saobernardo-br",
+      "domain": "saobernardo.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "São Bernardo do Campo",
+        "en": "City of São Bernardo do Campo",
+        "es": "São Bernardo do Campo"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "saogonca-br",
+      "domain": "saogonca.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "São Gonçalo",
+        "en": "City of São Gonçalo",
+        "es": "São Gonçalo"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sjc-br",
+      "domain": "sjc.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "São José dos Campos",
+        "en": "City of São José dos Campos",
+        "es": "São José dos Campos"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "slz-br",
+      "domain": "slz.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "São Luis",
+        "en": "City of São Luis",
+        "es": "São Luis"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sorocaba-br",
+      "domain": "sorocaba.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Sorocaba",
+        "en": "City of Sorocaba",
+        "es": "Sorocaba"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "the-br",
+      "domain": "the.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Teresina",
+        "en": "City of Teresina",
+        "es": "Teresina"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "udi-br",
+      "domain": "udi.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Uberlândia",
+        "en": "City of Uberlândia",
+        "es": "Uberlândia"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "vix-br",
+      "domain": "vix.br",
+      "group": "localidades",
+      "holder": "cpf_cnpj",
+      "meaning": {
+        "pt": "Vitória",
+        "en": "City of Vitória",
+        "es": "Vitória"
+      },
+      "document": {
+        "pt": "Nenhum documento listado na página oficial",
+        "en": "No document listed on the official page",
+        "es": "Ningún documento indicado en la página oficial"
+      },
+      "restrictions": {
+        "pt": "A página oficial não exige endereço na cidade",
+        "en": "The official page does not require an address in the city",
+        "es": "La página oficial no exige domicilio en la ciudad"
+      },
+      "rule_url": "https://registro.br/dominio/categorias/",
+      "checked": "2026-12-18"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "can.br",
+      "reason": {
+        "pt": "Categoria para candidatos em campanha eleitoral prevista na Resolução CGI.br 2008/008 (art. 14). Não está na lista vigente do Registro.br, e o motivo da retirada não aparece em fonte oficial.",
+        "en": "Category for candidates during election campaigns in CGI.br Resolution 2008/008 (art. 14). It is not in Registro.br's current list, and no official source gives the reason it was removed.",
+        "es": "Categoría para candidatos en campaña electoral prevista en la Resolución CGI.br 2008/008 (art. 14). No está en la lista vigente de Registro.br, y ninguna fuente oficial explica por qué se retiró."
+      }
+    },
+    {
+      "name": ".br direto (nome.br)",
+      "reason": {
+        "pt": "Não é categoria aberta a registro. O painel de estatísticas do Registro.br conta domínios diretamente sob .br, mas nenhuma página oficial diz que o registro esteja aberto ao público.",
+        "en": "Not a category open to registration. Registro.br's statistics panel counts domains directly under .br, but no official page says registration is open to the public.",
+        "es": "No es una categoría abierta al registro. El panel de estadísticas de Registro.br cuenta dominios directamente bajo .br, pero ninguna página oficial dice que el registro esté abierto al público."
+      }
+    }
+  ]
+}
