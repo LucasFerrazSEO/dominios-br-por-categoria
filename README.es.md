@@ -13,7 +13,7 @@ comprobante exigido, las restricciones, el enlace a la regla oficial y la
 fecha de la verificación, además de notas prácticas para SEO local e
 identidad de marca.
 
-Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarla, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creada y mantenida por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarla, use **Cite this repository** en GitHub (`CITATION.cff`).
 
 > **Esta no es una lista oficial.** Las reglas son de Registro.br y del
 > CGI.br, que pueden cambiarlas en cualquier momento. Consulte la página
@@ -31,7 +31,7 @@ Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Google Search, Perfil de Empresa de Google, Google Maps, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitaciones | Registro.br cambia sus categorías y reglas. Vea [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con negocio en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables como `adv-br` o `com-br` |
 
 ## Índice

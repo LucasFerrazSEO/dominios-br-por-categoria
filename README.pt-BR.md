@@ -12,7 +12,7 @@ física com CPF, pessoa jurídica com CNPJ ou as duas), o documento ou a
 comprovação exigida, as restrições, o link da regra oficial e a data da
 conferência, além de notas práticas para SEO local e identidade da marca.
 
-Criada e mantida por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criada e mantida por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 > **Esta não é uma lista oficial.** As regras são do Registro.br e do
 > CGI.br, que podem mudá-las a qualquer momento. Confira a página oficial
@@ -30,7 +30,7 @@ Criada e mantida por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Google Search, Perfil da Empresa no Google, Google Maps, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitações | O Registro.br muda categorias e regras. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO com sede em Belo Horizonte que atende empresas de todo o Brasil e brasileiros com negócio em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis como `adv-br` ou `com-br` |
 
 ## Sumário
